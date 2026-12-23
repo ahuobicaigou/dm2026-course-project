@@ -1,0 +1,108 @@
+{
+  "n_images": 600,
+  "n_classes": 6,
+  "feature_dim": 2025,
+  "pca_dim": 50,
+  "pca_variance": 0.8041898024570554,
+  "methods": [
+    {
+      "method": "KMeans",
+      "ARI": 1.0,
+      "NMI": 1.0,
+      "Homogeneity": 1.0,
+      "Completeness": 1.0,
+      "V-measure": 1.0,
+      "Purity": 1.0,
+      "MappedAcc": 1.0,
+      "Silhouette": 0.5248711250026574
+    },
+    {
+      "method": "GMM",
+      "ARI": 1.0,
+      "NMI": 1.0,
+      "Homogeneity": 1.0,
+      "Completeness": 1.0,
+      "V-measure": 1.0,
+      "Purity": 1.0,
+      "MappedAcc": 1.0,
+      "Silhouette": 0.5248711250026574
+    },
+    {
+      "method": "Agglomerative",
+      "ARI": 1.0,
+      "NMI": 1.0,
+      "Homogeneity": 1.0,
+      "Completeness": 1.0,
+      "V-measure": 1.0,
+      "Purity": 1.0,
+      "MappedAcc": 1.0,
+      "Silhouette": 0.5248711250026574
+    },
+    {
+      "method": "Spectral",
+      "ARI": 0.35021985058412614,
+      "NMI": 0.6553224386998542,
+      "Homogeneity": 0.5249458731003418,
+      "Completeness": 0.8718590199639819,
+      "V-measure": 0.6553224386998541,
+      "Purity": 0.5483333333333333,
+      "MappedAcc": 0.5333333333333333,
+      "Silhouette": 0.13287820768482486
+    }
+  ],
+  "best_method": "KMeans",
+  "best_metrics": {
+    "method": "KMeans",
+    "ARI": 1.0,
+    "NMI": 1.0,
+    "Homogeneity": 1.0,
+    "Completeness": 1.0,
+    "V-measure": 1.0,
+    "Purity": 1.0,
+    "MappedAcc": 1.0,
+    "Silhouette": 0.5248711250026574
+  },
+  "k_selection": {
+    "k": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "inertia": [
+      566239.9362539406,
+      386318.5786818209,
+      271260.1147943271,
+      185166.10745960192,
+      155995.3705184705,
+      148247.2490562176,
+      141891.10898105038,
+      136685.0267924522,
+      133375.5891758459
+    ],
+    "silhouette": [
+      0.39274547078031147,
+      0.44892873141498285,
+      0.5143485614582293,
+      0.6040796437225331,
+      0.5248711250026574,
+      0.48804544341038225,
+      0.42109165676098165,
+      0.42183269568697873,
+      0.40433509455307226
+    ]
+  },
+  "classes": [
+    "bottle",
+    "cable",
+    "leather",
+    "pill",
+    "tile",
+    "transistor"
+  ]
+}

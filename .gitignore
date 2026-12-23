@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+Cluster/
+Image_Anomaly_Detection/
+thyroid/
+FinanceQA/
+course-report-template/
+weather.csv
+作业说明_2026.pdf
+数据挖掘导论报告模版.doc
+新建 文本文档.txt
+*.zip
